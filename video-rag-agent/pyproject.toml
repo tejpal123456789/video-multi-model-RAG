@@ -1,0 +1,39 @@
+[project]
+name = "video-rag-agent"
+version = "0.1.0"
+description = "Agentic Video RAG System with LangGraph and Streamlit"
+readme = "README.md"
+requires-python = ">=3.12,<4.0"
+dependencies = [
+    "anthropic>=0.55.0",
+    "langgraph>=0.2.0",
+    "langchain>=0.3.0",
+    "langchain-anthropic>=0.2.0",
+    "streamlit>=1.39.0",
+    "streamlit-chat>=0.1.1",
+    "pydantic>=2.11.7",
+    "pydantic-settings>=2.10.0",
+    "python-dotenv>=1.1.0",
+    "httpx>=0.27.0",
+    "typing-extensions>=4.12.0",
+    "loguru>=0.7.3",
+    "opik>=1.7.36",
+    "pixeltable>=0.4.1",
+    "moviepy>=2.2.1",
+    "pillow>=10.0.0",
+    "ruff>=0.12.0",
+    "sentence-transformers>=4.1.0",
+    "transformers>=4.52.4",
+    "fastmcp>=2.5.2"
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/video_rag_agent", "ui"]
+
+[tool.ruff]
+target-version = "py312"
+
